@@ -2,7 +2,7 @@
 
 An autonomous, stateful tool suite that securely bridges a Large Language Model (Claude Desktop) with an isolated, local SQLite data store utilizing Anthropic’s **Model Context Protocol (MCP)**. 
 
-Instead of operating as a standard sandboxed chatbot, this architecture transforms the LLM into a stateful agent capable of executing secure CRUD operations directly on your local machine over standard I/O (STDIO).
+Instead of operating as a standard sandboxed chatbot, this architecture transforms the LLM into a stateful agent capable of executing secure CRUD operations directly on the local machine over standard I/O (STDIO).
 
 ---
 
